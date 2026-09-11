@@ -7,9 +7,19 @@ Before that, I was building Bing Maps in the Data team, and I was also building 
 
 ## Public Speaking
 
-I did a talk at the Overture Maps Foundation 2026 Member Summit:
+### Beyond the Dataset: Why Overture's Schema Matters
 
-[Beyond the Dataset: Why Overture's Schema Matters](https://docs.google.com/presentation/d/1STo7RTcych7NCqUTdxuNN7BV8H_OVOJx/edit?usp=drivesdk&ouid=108828850791810566423&rtpof=true&sd=true) ([Event link](https://overturesummit2026.sched.com/event/2I5y4/beyond-the-dataset-why-overtures-schema-matters-bogdan-bebic-microsoft?iframe=no&w=100%&sidebar=yes&bg=no))
+📍 Florence, Italy 🇮🇹
+
+**Event:**  
+Overture Maps Foundation 2026 Member Summit ([link](https://overturesummit2026.sched.com/event/2I5y4/beyond-the-dataset-why-overtures-schema-matters-bogdan-bebic-microsoft?iframe=no&w=100%&sidebar=yes&bg=no))
+
+**Abstract:**  
+In the AI era, data usability matters as much as data quality.
+At Bing Maps, we've learned that Overture's most lasting contribution to the Addresses theme may be its schema, not its rows.
+This talk shares lessons from our ongoing journey: escaping closed-ecosystem formats, adopting TomTom Orbis Maps address data, migrating our pipelines toward GeoParquet and Overture-aligned schemas, and starting conversations about format convergence.
+The work is not finished — but the direction is clear, and the early wins are already tangible.  
+[Deck](https://docs.google.com/presentation/d/1STo7RTcych7NCqUTdxuNN7BV8H_OVOJx/edit?usp=drivesdk&ouid=108828850791810566423&rtpof=true&sd=true)
 
 ## Blogs
 
